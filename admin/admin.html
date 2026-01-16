@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🔐 Admin Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+
+    <div id="loginMsg"></div>
+</div>
+
+<div class="container" id="adminPanel" style="display:none;">
+    <h2>⚙️ Admin Panel</h2>
+
+    <input type="text" id="vno" placeholder="Vehicle Number">
+    <input type="text" id="owner" placeholder="Owner Name">
+    <input type="text" id="type" placeholder="Vehicle Type">
+    <input type="text" id="model" placeholder="Model">
+    <input type="text" id="fuel" placeholder="Fuel Type">
+    <input type="text" id="city" placeholder="City">
+
+    <button onclick="addVehicle()">Add / Update Vehicle</button>
+
+    <h3>📋 Vehicle List</h3>
+    <div id="vehicleList"></div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
+
